@@ -1,6 +1,6 @@
 # Chethan Reddy
 
-**Forward Deployed Engineer (FDE-2) at [Staple AI](https://www.staple.ai/) · Agentic AI & enterprise AI systems · India**
+**Forward Deployed Engineer (FDE-2) at [Staple AI](https://www.staple.ai/) · Agentic AI & enterprise AI systems · Bengaluru, India**
 
 I turn enterprise requirements into AI applications, customer adoption agents and reliable workflows. At Staple AI, I own engineering delivery for **20+ enterprise customers** and personally implement **approximately 80% of the requirements for my customer portfolio**, from solution design and code to testing, rollout and production support. I joined Staple in May 2023 and moved into the FDE-2 role in May 2025.
 
