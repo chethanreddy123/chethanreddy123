@@ -40,6 +40,6 @@ The agent lab is new personal demonstration work; the other repositories are ear
 
 ## Connect
 
-Based in India and interested in remote FDE, applied/agentic AI and AI platform engineering opportunities that can be performed from India.
+Based in Bengaluru, Karnataka, India and interested in remote FDE, applied/agentic AI and AI platform engineering opportunities that can be performed from India.
 
 [Email](mailto:achethanreddy1921@gmail.com) · [LinkedIn](https://www.linkedin.com/in/achethanreddy/) · [Portfolio](https://chethanreddy123.github.io/portfolio-website/)
